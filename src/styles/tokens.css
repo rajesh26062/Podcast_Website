@@ -1,0 +1,46 @@
+:root {
+  /* Core Studio Palette */
+  --bg-studio: #12100e;
+  --bg-studio-elevated: #1b1815;
+  --bg-studio-card: #211d19;
+  --bg-cream: #f4efe6;
+  --bg-cream-alt: #ebe3d5;
+  --bg-cream-card: #faf7f2;
+
+  /* Ink & Text */
+  --ink-light: #f4efe6;
+  --ink-light-muted: #b6ada0;
+  --ink-light-subtle: #857c70;
+  --ink-dark: #1a1714;
+  --ink-dark-muted: #564f46;
+  --ink-dark-subtle: #7d7468;
+
+  /* Brand Accents */
+  --accent-terracotta: #d46a38;
+  --accent-terracotta-hover: #e17b4a;
+  --accent-brass: #c99e63;
+  --accent-sage: #5c7a67;
+
+  /* Hairline Borders */
+  --border-dark: rgba(244, 239, 230, 0.12);
+  --border-dark-strong: rgba(244, 239, 230, 0.24);
+  --border-light: rgba(26, 23, 20, 0.12);
+  --border-light-strong: rgba(26, 23, 20, 0.25);
+
+  /* Typography */
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Layout & Radius */
+  --container-max: 1220px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-studio: 0 24px 60px rgba(0, 0, 0, 0.45);
+  --shadow-card: 0 10px 30px rgba(26, 23, 20, 0.06);
+  --shadow-player: 0 -10px 40px rgba(0, 0, 0, 0.45);
+}

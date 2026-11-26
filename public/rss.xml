@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>After Hours Studio</title>
+    <link>https://afterhoursstudio.fm</link>
+    <language>en-us</language>
+    <itunes:author>Julian Mercer</itunes:author>
+    <description>Long-form conversations with architects, composers, technologists, and writers on how remarkable work gets made—recorded in warm analog fidelity.</description>
+    <itunes:category text="Arts" />
+    <item>
+      <title>Ep. 042 — Designing Rooms That Remember Sound with Elena Vance</title>
+      <itunes:duration>58:14</itunes:duration>
+      <pubDate>Tue, 24 Nov 2026 08:00:00 GMT</pubDate>
+      <description>Acoustic architect Elena Vance joins Julian to unpack why certain spaces feel calm before you say a word, and what digital culture loses when everything sounds dry and compressed.</description>
+    </item>
+    <item>
+      <title>Ep. 041 — Slow Software in an Age of Endless Feeds with Marcus Chen</title>
+      <itunes:duration>64:40</itunes:duration>
+      <pubDate>Tue, 17 Nov 2026 08:00:00 GMT</pubDate>
+      <description>Toolmaker and independent researcher Marcus Chen on building calm, local-first software that respects human attention.</description>
+    </item>
+  </channel>
+</rss>
